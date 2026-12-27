@@ -1,0 +1,238 @@
+Ticket_ID,Airline,Origin,Destination,Distance_km,Class,Days_Before_Departure,Price_USD
+1,Saudia,Mumbai,Paris,2643.0,Economy,28.0,555.3
+2,Etihad,Istanbul,Jeddah,8266.0,Business,98.0,2070.27
+3,British Airways,Dubai,Riyadh,2698.0,First,21.0,1883.11
+4,Emirates,London,Istanbul,7956.0,First,24.0,5349.65
+5,Qatar Airways,Doha,Dubai,1308.0,Business,60.0,516.19
+6,Turkish Airlines,Mumbai,Istanbul,9382.0,First,19.0,6495.84
+7,Emirates,Doha,Dubai,3506.0,Economy,85.0,439.16
+8,Turkish Airlines,Istanbul,Doha,6122.0,First,88.0,2323.31
+9,Qatar Airways,Paris,Riyadh,7150.0,Business,24.0,3032.38
+10,Flynas,New York,Jeddah,3760.0,First,36.0,2282.17
+11,Saudia,Mumbai,New York,6328.0,First,60.0,3257.78
+12,Qatar Airways,Doha,Cairo,5589.0,Business,108.0,1404.2
+13,Flynas,Mumbai,Paris,2049.0,Business,72.0,632.42
+14,Qatar Airways,Doha,Cairo,9572.0,Economy,48.0,1485.53
+15,Lufthansa,Jeddah,Cairo,5492.0,Business,38.0,2210.16
+16,Saudia,Paris,London,6122.0,First,9.0,2895.64
+17,Turkish Airlines,New York,Mumbai,6122.0,Business,82.0,1334.79
+18,Lufthansa,New York,Riyadh,11244.0,Economy,37.0,1929.27
+20,Lufthansa,Paris,Dubai,9731.0,First,4.0,7601.0
+21,Qatar Airways,Doha,New York,6122.0,First,19.0,7698.07
+22,British Airways,Unknown,New York,1430.0,Business,3.0,790.36
+23,Saudia,Istanbul,Unknown,6122.0,Business,23.0,2675.72
+24,Emirates,Istanbul,Jeddah,440.0,Economy,86.0,185.7
+25,Etihad,Riyadh,Unknown,2533.0,Business,54.0,876.97
+26,Etihad,Mumbai,Istanbul,3201.0,Business,71.0,1029.87
+27,Saudia,Istanbul,Cairo,2880.0,Economy,38.0,507.24
+28,British Airways,Riyadh,Dubai,10297.0,Economy,93.0,1234.43
+29,Qatar Airways,New York,Istanbul,2817.0,Business,99.0,682.12
+30,Saudia,Jeddah,London,6248.0,Business,82.0,1613.13
+31,Etihad,Jeddah,Istanbul,9267.0,First,60.0,5746.4
+32,Lufthansa,Dubai,New York,1682.0,First,83.0,644.19
+33,Lufthansa,Unknown,London,10010.0,Business,44.0,3606.08
+34,Etihad,Mumbai,London,4319.0,Economy,53.0,815.27
+35,Saudia,Doha,London,5531.0,First,45.0,3229.28
+36,Flynas,Doha,Istanbul,2695.0,Economy,55.0,552.54
+37,British Airways,Paris,Doha,8180.0,Business,40.0,3088.65
+39,Emirates,Paris,Istanbul,3605.0,Economy,19.0,844.79
+40,Qatar Airways,Mumbai,Cairo,4434.0,Economy,99.0,504.74
+41,Unknown,Unknown,Paris,8451.0,First,4.0,6581.19
+42,Qatar Airways,Istanbul,Dubai,11502.0,Economy,43.0,1934.15
+43,Flynas,Mumbai,Istanbul,10486.0,First,95.0,3977.68
+45,Qatar Airways,Riyadh,Paris,471.0,First,88.0,280.23
+46,British Airways,Dubai,Paris,2652.0,Economy,39.0,533.61
+48,British Airways,London,Paris,3448.0,Unknown,15.0,863.15
+49,Unknown,London,New York,3482.0,Economy,90.0,522.34
+50,Emirates,Riyadh,New York,3696.0,Economy,6.0,907.58
+51,Emirates,Cairo,Istanbul,10191.0,Business,20.0,4532.22
+52,Qatar Airways,Mumbai,London,8504.0,Economy,76.0,988.75
+53,Turkish Airlines,Jeddah,Istanbul,5677.0,Economy,76.0,717.41
+54,Turkish Airlines,Paris,Cairo,11328.0,Business,80.0,2704.53
+56,Turkish Airlines,Paris,New York,9950.0,Economy,66.0,1407.07
+57,British Airways,Paris,Unknown,1062.0,Business,26.0,556.44
+58,Qatar Airways,Mumbai,Paris,5736.0,First,30.0,3786.09
+59,Lufthansa,Mumbai,Istanbul,951.0,Economy,102.0,134.76
+60,British Airways,Jeddah,Paris,4868.0,First,81.0,1952.84
+61,Lufthansa,New York,Doha,11300.0,First,9.0,8559.08
+62,Flynas,London,Dubai,4101.0,First,18.0,2912.55
+63,Etihad,Istanbul,London,2201.0,Business,80.0,532.94
+64,Saudia,Dubai,Jeddah,6533.0,First,37.0,4045.74
+65,British Airways,Riyadh,Paris,8616.0,Business,87.0,2085.04
+66,Turkish Airlines,Dubai,Riyadh,718.0,Economy,72.0,106.07
+67,Qatar Airways,Jeddah,Cairo,6879.0,First,111.0,2555.85
+68,Etihad,Unknown,Istanbul,6998.0,Economy,8.0,1677.98
+69,Turkish Airlines,Dubai,London,931.0,First,6.0,814.07
+70,Qatar Airways,Cairo,Mumbai,4258.0,First,60.0,2073.14
+71,British Airways,New York,Riyadh,3485.0,Economy,95.0,498.29
+72,Qatar Airways,Cairo,Paris,5031.0,Economy,92.0,597.5
+73,Flynas,Jeddah,London,3101.0,First,64.0,1444.13
+74,Lufthansa,Jeddah,Cairo,8292.0,Economy,87.0,905.78
+75,Etihad,Riyadh,Mumbai,3075.0,Economy,32.0,631.08
+76,Flynas,Doha,London,1621.0,Economy,60.0,380.98
+77,Etihad,Istanbul,Dubai,6447.0,Economy,74.0,775.55
+78,Saudia,Istanbul,Cairo,8736.0,First,61.0,4160.18
+79,Unknown,Jeddah,Doha,965.0,Economy,8.0,287.58
+80,Saudia,New York,Istanbul,8125.0,Business,3.0,4032.71
+81,British Airways,Jeddah,Dubai,6122.0,Economy,13.0,2284.29
+82,Lufthansa,New York,Dubai,804.0,First,16.0,650.83
+83,Unknown,Doha,Dubai,6644.0,First,110.0,2499.06
+84,Lufthansa,Cairo,Riyadh,4239.0,Economy,21.0,942.15
+85,Turkish Airlines,Paris,Cairo,10287.0,Business,112.0,2497.11
+86,Lufthansa,Dubai,New York,2167.0,Business,107.0,594.92
+87,Qatar Airways,Mumbai,Unknown,884.0,Business,14.0,440.82
+88,Lufthansa,Jeddah,Doha,6188.0,Business,35.0,2445.98
+89,Lufthansa,Istanbul,New York,5347.0,Business,66.0,1512.77
+90,Qatar Airways,Unknown,Jeddah,11901.0,Business,75.0,3014.65
+91,British Airways,Mumbai,Unknown,5613.0,Business,30.0,2297.97
+92,British Airways,New York,Jeddah,6122.0,Business,40.0,3975.44
+93,Lufthansa,Paris,Dubai,2068.0,Economy,93.0,354.7
+94,Etihad,Istanbul,Riyadh,396.0,First,107.0,245.53
+95,Lufthansa,Mumbai,Cairo,11306.0,Economy,19.0,2325.11
+96,Flynas,Paris,Cairo,2607.0,Economy,73.0,382.22
+97,Lufthansa,Paris,Cairo,1888.0,First,66.0,1030.1
+98,Unknown,New York,Mumbai,8561.0,Economy,98.0,1001.0
+99,British Airways,Mumbai,London,1168.0,Economy,27.0,355.78
+100,Lufthansa,Doha,Riyadh,5802.0,Business,96.0,1479.53
+101,Saudia,New York,Doha,10818.0,Economy,25.0,2227.96
+102,British Airways,Mumbai,Unknown,8838.0,Economy,62.0,1211.14
+103,Etihad,Cairo,Istanbul,8201.0,Business,86.0,2009.24
+104,Unknown,Mumbai,Paris,3857.0,Business,60.0,1310.46
+105,Lufthansa,Mumbai,London,6122.0,Economy,19.0,1792.07
+106,Emirates,Dubai,Cairo,7266.0,Economy,62.0,1058.28
+107,Flynas,Jeddah,Istanbul,7532.0,Economy,68.0,981.05
+108,Flynas,Unknown,Doha,3314.0,Business,47.0,1198.38
+110,Qatar Airways,Istanbul,Riyadh,2623.0,Business,18.0,1243.63
+111,Etihad,Cairo,Riyadh,11081.0,Business,91.0,2627.88
+112,Saudia,Doha,Cairo,8949.0,First,39.0,5377.31
+113,British Airways,Istanbul,Dubai,7074.0,First,97.0,2656.31
+114,Saudia,Cairo,Paris,5301.0,Economy,114.0,696.06
+115,Turkish Airlines,Doha,Unknown,10409.0,First,60.0,4295.4
+116,Emirates,London,Dubai,10021.0,First,41.0,5889.12
+117,Emirates,Unknown,New York,8817.0,Economy,8.0,2038.94
+118,Saudia,London,Jeddah,7499.0,Economy,3.0,1749.77
+119,Unknown,Jeddah,Cairo,2974.0,Economy,117.0,393.39
+120,Saudia,Cairo,Jeddah,5106.0,First,50.0,2720.95
+121,Flynas,London,Unknown,2060.0,Business,76.0,523.36
+122,Saudia,Riyadh,Istanbul,2195.0,Economy,97.0,425.61
+123,Unknown,Riyadh,Paris,7345.0,Economy,86.0,848.01
+124,Unknown,Paris,Dubai,2970.0,Business,69.0,817.76
+125,British Airways,Istanbul,Cairo,4168.0,Business,7.0,2044.55
+126,Etihad,Doha,Riyadh,2279.0,Economy,60.0,306.5
+127,British Airways,Doha,Riyadh,5010.0,First,106.0,1947.5
+128,Saudia,Paris,Istanbul,7129.0,First,63.0,3316.6
+129,Flynas,Riyadh,Dubai,7895.0,Business,83.0,1895.91
+130,Emirates,London,Istanbul,6494.0,Economy,5.0,1593.55
+131,Flynas,Dubai,Riyadh,9975.0,Business,108.0,2477.71
+132,Etihad,Paris,Cairo,1602.0,Business,60.0,824.72
+133,Qatar Airways,Istanbul,Paris,484.0,First,70.0,293.25
+134,Saudia,Jeddah,Cairo,4205.0,Economy,49.0,742.15
+135,Saudia,Unknown,Unknown,9160.0,Economy,12.0,2045.27
+136,Emirates,Paris,Doha,10255.0,Business,94.0,2392.13
+137,British Airways,Cairo,Riyadh,4918.0,Economy,101.0,584.62
+138,Lufthansa,Riyadh,Doha,7826.0,First,24.0,5264.14
+139,Flynas,New York,Paris,7324.0,Economy,71.0,921.18
+140,Qatar Airways,Paris,London,11511.0,Business,66.0,3274.89
+141,Saudia,Dubai,Unknown,10709.0,Business,7.0,5133.78
+142,Emirates,New York,Paris,8104.0,Economy,78.0,916.41
+143,Emirates,London,Cairo,8474.0,Business,108.0,1984.74
+144,Turkish Airlines,Doha,Jeddah,11773.0,Business,56.0,3758.74
+145,Etihad,Jeddah,Cairo,4154.0,First,89.0,1554.41
+146,Saudia,Cairo,London,4529.0,Business,30.0,1883.93
+147,Qatar Airways,London,Mumbai,9400.0,Business,117.0,2299.94
+148,Turkish Airlines,Dubai,Riyadh,7661.0,Economy,71.0,955.08
+149,Saudia,Jeddah,London,2927.0,Economy,71.0,373.53
+150,Qatar Airways,Doha,London,6143.0,First,14.0,4434.71
+151,Qatar Airways,Cairo,Paris,3733.0,First,48.0,2110.31
+152,Qatar Airways,Dubai,Mumbai,4151.0,Economy,23.0,857.6
+153,Turkish Airlines,Riyadh,Mumbai,1548.0,First,50.0,935.49
+154,Qatar Airways,Mumbai,Dubai,6407.0,Unknown,89.0,770.28
+155,Emirates,Paris,Jeddah,2186.0,First,67.0,1135.92
+156,Emirates,Unknown,New York,3806.0,Unknown,11.0,2852.67
+157,Turkish Airlines,Paris,Istanbul,6948.0,First,52.0,3648.54
+158,Saudia,Unknown,Riyadh,11771.0,Business,116.0,2789.98
+159,British Airways,London,Riyadh,4772.0,Economy,82.0,626.66
+160,British Airways,London,Riyadh,5319.0,Economy,15.0,1254.97
+161,Emirates,Paris,London,9472.0,First,118.0,3519.14
+162,British Airways,Riyadh,New York,9279.0,First,98.0,3485.76
+163,Qatar Airways,Dubai,Jeddah,11848.0,First,81.0,4419.58
+164,Qatar Airways,Paris,Mumbai,9012.0,First,38.0,5367.82
+165,Qatar Airways,Istanbul,London,4565.0,First,81.0,1798.55
+166,Emirates,London,Doha,8152.0,Unknown,70.0,3552.64
+167,British Airways,New York,Unknown,5059.0,Unknown,3.0,2536.28
+168,Qatar Airways,Istanbul,Mumbai,10760.0,Economy,32.0,2052.97
+169,Unknown,Mumbai,Paris,10515.0,First,56.0,5363.96
+170,British Airways,London,Jeddah,9263.0,First,20.0,6473.45
+171,Saudia,Doha,Unknown,9131.0,Unknown,115.0,3391.11
+173,Lufthansa,Mumbai,Doha,2274.0,Economy,40.0,451.04
+174,Emirates,Doha,Istanbul,7767.0,First,73.0,3172.05
+176,Etihad,Doha,Paris,4413.0,Business,112.0,1069.93
+177,Unknown,Jeddah,Doha,336.0,First,45.0,275.34
+178,Flynas,Doha,Mumbai,6188.0,First,78.0,2396.76
+179,Lufthansa,Cairo,Riyadh,6952.0,First,93.0,2601.86
+180,Flynas,Istanbul,Jeddah,695.0,First,75.0,395.88
+181,Flynas,London,Cairo,8149.0,Economy,105.0,912.09
+182,Emirates,Riyadh,Istanbul,8765.0,Economy,39.0,1486.51
+183,Turkish Airlines,Unknown,Mumbai,11903.0,Economy,60.0,2026.29
+185,Emirates,Paris,Riyadh,6122.0,Business,45.0,4168.67
+187,Turkish Airlines,Doha,New York,2609.0,First,31.0,1767.21
+188,Lufthansa,London,Dubai,11323.0,Business,100.0,2737.17
+189,Lufthansa,Cairo,Unknown,6122.0,First,54.0,425.98
+190,British Airways,Doha,Jeddah,10590.0,First,30.0,6803.82
+191,Etihad,Istanbul,Unknown,7130.0,Business,72.0,2026.24
+192,Lufthansa,Istanbul,Paris,807.0,Economy,85.0,160.57
+193,British Airways,Paris,Istanbul,7993.0,Economy,55.0,1204.97
+194,Qatar Airways,Dubai,Doha,1647.0,First,70.0,804.6
+195,Qatar Airways,New York,Cairo,3900.0,Economy,3.0,916.82
+196,Qatar Airways,Dubai,New York,1891.0,First,76.0,869.1
+198,Flynas,London,Riyadh,8465.0,Economy,13.0,1775.34
+199,Lufthansa,Paris,New York,9628.0,Unknown,31.0,1825.15
+200,Etihad,Paris,Doha,6019.0,First,106.0,2247.61
+202,Lufthansa,Riyadh,Dubai,11626.0,Unknown,68.0,1537.27
+203,British Airways,London,Istanbul,637.0,Business,115.0,278.66
+204,British Airways,Riyadh,New York,2639.0,First,54.0,1414.68
+205,Emirates,Mumbai,Paris,623.0,Unknown,58.0,293.77
+206,Flynas,Riyadh,Mumbai,1531.0,Business,102.0,547.91
+207,Emirates,Istanbul,New York,444.0,Business,93.0,248.52
+208,British Airways,Cairo,Doha,10371.0,Unknown,101.0,1268.99
+209,British Airways,London,Unknown,966.0,Economy,4.0,361.61
+210,Etihad,New York,Cairo,11384.0,Economy,11.0,2472.36
+211,Turkish Airlines,Cairo,Dubai,3045.0,First,98.0,1226.63
+212,Flynas,Riyadh,Mumbai,3843.0,First,81.0,1494.54
+213,British Airways,Doha,Istanbul,6355.0,Business,90.0,1616.61
+214,Flynas,Istanbul,Cairo,6704.0,Business,64.0,2040.9
+215,Emirates,Istanbul,Mumbai,2605.0,First,37.0,1615.37
+216,Saudia,Unknown,Riyadh,11094.0,First,85.0,4174.01
+217,Etihad,Dubai,New York,4002.0,Business,75.0,1066.93
+218,Turkish Airlines,Riyadh,Cairo,10682.0,Economy,5.0,2392.27
+219,Emirates,Unknown,Mumbai,11228.0,First,37.0,6845.55
+220,Lufthansa,Doha,Cairo,1463.0,First,32.0,1073.36
+221,Turkish Airlines,Jeddah,Paris,636.0,First,67.0,372.85
+222,Emirates,Cairo,New York,8903.0,Economy,106.0,1120.52
+223,Emirates,Paris,Dubai,10595.0,Economy,101.0,1298.37
+224,Turkish Airlines,Unknown,Dubai,6204.0,Unknown,91.0,1501.05
+225,Turkish Airlines,Riyadh,Paris,9699.0,First,34.0,6071.56
+226,British Airways,Paris,Dubai,2224.0,First,84.0,1005.86
+227,Lufthansa,Cairo,Riyadh,5792.0,Economy,50.0,968.12
+228,Unknown,Jeddah,Riyadh,9316.0,Economy,60.0,1315.64
+229,Turkish Airlines,London,Paris,9280.0,Business,61.0,2854.75
+230,Qatar Airways,Doha,Riyadh,376.0,Business,48.0,281.79
+231,Qatar Airways,London,Mumbai,11153.0,First,1.0,8852.69
+232,Turkish Airlines,Doha,Cairo,4307.0,Business,114.0,1091.12
+233,Emirates,Paris,Doha,4278.0,Business,43.0,1610.66
+234,British Airways,London,Unknown,7886.0,Economy,25.0,1594.79
+235,Unknown,Riyadh,Jeddah,5058.0,First,65.0,2398.78
+236,Turkish Airlines,Mumbai,Istanbul,9840.0,Economy,4.0,2322.56
+237,Lufthansa,New York,Riyadh,7370.0,Business,60.0,1783.66
+238,Saudia,Mumbai,New York,4433.0,Economy,76.0,562.73
+239,Flynas,Mumbai,Riyadh,6122.0,First,31.0,6895.45
+240,Turkish Airlines,Mumbai,Istanbul,6955.0,Business,7.0,3467.59
+241,Saudia,Istanbul,Doha,3516.0,Economy,6.0,875.76
+242,British Airways,Jeddah,Paris,2551.0,First,34.0,1686.46
+243,Lufthansa,London,Istanbul,7175.0,Business,79.0,1835.17
+244,Flynas,London,Riyadh,7406.0,Business,34.0,2915.5
+246,Qatar Airways,Cairo,Paris,2389.0,First,33.0,1513.01
+247,Turkish Airlines,Dubai,Paris,6941.0,First,36.0,4298.76
+248,Saudia,Doha,London,7396.0,Business,34.0,3008.26
+249,Lufthansa,Riyadh,Istanbul,8028.0,Business,58.0,2540.92
+250,Unknown,Paris,New York,11507.0,Economy,72.0,1525.2
